@@ -28,4 +28,7 @@ Utilizaremos a tag `<button>` para criar o botão e adicionaremos a função `"o
 
 `<button type="button" onclick="document.getElementById('demo').innerHTML = Date()">` O texto que irá dentro do botão`</button>`
 
-`<p id="demo"`>texto dque irá no paragrafo`</p>`
+`<p id="demo"`>texto que irá no paragrafo`</p>`
+
+
+Deste modo, o JavaScript está dentro do HTML.
