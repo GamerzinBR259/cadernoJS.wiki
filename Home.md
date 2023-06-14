@@ -87,7 +87,7 @@ Para realizar a linkagem do JavaScript no HTML, pode se fazer do seguinte métod
 
 ## - Criar uma função JavaScript
 
-Para podermos recriar o código dentro do JavaScript, precisaremos criar uma função vazia na qual deve ter seu conteúdo especificado entre as chaves no código 
+Para podermos recriar o código dentro do JavaScript, precisaremos criar uma função vazia na que deve ter seu conteúdo explícito entre as chaves da função 
 
 function datahora(){
 
