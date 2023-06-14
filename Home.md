@@ -7,11 +7,17 @@ Para começar a exibir a data em HTML, primeiro vamos fazer um novo arquivo HTML
 
 `<!DOCTYPE html>`
 `<html>`
+
 `<head>`
+
 `<title></title>`
+
 `</head>`
+
 `<body>`
+
 `</body>`
+
 `</html>`
  
 sendo o "/" o caractér que fecha a tag, pode se usar o comando html5 para agilizar o processo.
