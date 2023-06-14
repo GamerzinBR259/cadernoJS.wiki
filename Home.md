@@ -1,4 +1,4 @@
-# Caderno JS
+# Caderno JS - Como Exibir a data em Documento HTML em duas formas diferentes
 
 ## - Criar o arquivo HTML
 
@@ -91,6 +91,14 @@ Para podermos recriar o código dentro do JavaScript, precisaremos criar uma fun
 
 function datahora(){
 
-    `document.getElementById('demo').innerHTML = Date()`
+}
+
+## Criar a função que exiba a Data e Hora atuais ao clicar no botão programado
+
+Feita a função datahora(), agora colocaremos o código que queremos que seja executado dentro dela, como no exemplo a seguir.
+
+function datahora(){
+
+   ``document.getElementById('demo').innerHTML = Date()``
 
 }
