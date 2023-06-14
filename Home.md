@@ -99,6 +99,8 @@ Feita a função datahora(), agora colocaremos o código que queremos que seja e
 
 function datahora(){
 
-   ``document.getElementById('demo').innerHTML = Date()``
+   `document.getElementById('demo').innerHTML = Date()`
 
 }
+
+Esta função tem o mesmo efeito que a outra, a principal diferença é a facilidade do código por ser menor e mais prático, além de separá-lo do HTML e tendo um arquivo próprio, tendo mais organização.
