@@ -84,3 +84,13 @@ Para realizar a linkagem do JavaScript no HTML, pode se fazer do seguinte métod
 `<script src="script.js"></script>`
 
 `</body>`
+
+## - Criar uma função JavaScript
+
+Para podermos recriar o código dentro do JavaScript, precisaremos criar uma função vazia na qual deve ter seu conteúdo especificado entre as chaves no código 
+
+function datahora(){
+
+    document.getElementById('demo').innerHTML = Date()
+
+}
