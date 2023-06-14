@@ -4,13 +4,13 @@
 
 Para começar a exibir a data em HTML, primeiro vamos fazer um novo arquivo HTML, como por exemplo "index.html". Logo após criar o arquivo, colocaremos as tags básicas do arquivo HTML, <html> <head> <title> <body>, vamos monta-lá da seguinte forma : 
 
- `<html>`
-`<head>`
-`<title></title>`
-`</head>`
-`<body>`
-`</body>`
-`</html>`
+*  `<html>`
+* `<head>`
+* `<title></title>`
+* `</head>`
+* `<body>`
+* `</body>`
+* `</html>`
  
 sendo o "/" o caractér que fecha a tag, pode se usar o comando html5 para agilizar o processo.
 
