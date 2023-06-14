@@ -2,6 +2,8 @@
 
 ## Introdução
 
+Neste tutorial iremos aprender a como criar uma página HMTL básica com um botão, e ao clicar nesse botão, utiliza uma função JavaScript e exibe a data e hora atuais.
+
 ## - Criar o arquivo HTML
 
 Para começar a exibir a data em HTML, primeiro vamos fazer um novo arquivo HTML, como por exemplo "index.html". Logo após criar o arquivo, colocaremos as tags básicas do arquivo HTML, <html> <head> <title> <body>, vamos monta-lá da seguinte forma : 
