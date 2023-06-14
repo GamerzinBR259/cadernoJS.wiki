@@ -93,7 +93,7 @@ function datahora(){
 
 }
 
-## Criar a função que exiba a Data e Hora atuais ao clicar no botão programado
+## - Criar a função que exiba a Data e Hora atuais ao clicar no botão programado
 
 Feita a função datahora(), agora colocaremos o código que queremos que seja executado dentro dela, como no exemplo a seguir.
 
@@ -105,7 +105,7 @@ function datahora(){
 
 Esta função tem o mesmo efeito que a outra, a principal diferença é a facilidade do código por ser menor e mais prático, além de separá-lo do HTML e tendo um arquivo próprio, tendo mais organização.
 
-## Linkar a função do JavaScript no botão criado no HTML
+## - Linkar a função do JavaScript no botão criado no HTML
 
 E por fim, faltou para nós só linkarmos a função criada no botão que esta dentro do HTML, algo simples de se fazer, pois pegaremos o nome da função, que no caso é `datahora()` e colocaremos dentro do `onclick`, que ficará da seguinte maneira
 
