@@ -91,6 +91,6 @@ Para podermos recriar o código dentro do JavaScript, precisaremos criar uma fun
 
 function datahora(){
 
-    document.getElementById('demo').innerHTML = Date()
+    `document.getElementById('demo').innerHTML = Date()`
 
 }
