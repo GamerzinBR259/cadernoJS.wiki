@@ -17,3 +17,4 @@ sendo o "/" o caractér que fecha a tag, pode se usar o comando html5 para agili
 ## 2 - Colocando os botões
 
 Utilizaremos a tag `<button>` para criar o botão e adicionaremos a função `"onclick"`(ao clicar) , e em baixo colocar um id no paragrafo para especificá-lo
+`<button type="button" onclick="document.getElementById('demo').innerHTML = Date()">` O texto que irá dentro do botão`</button>`
