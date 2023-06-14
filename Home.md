@@ -40,3 +40,16 @@ Deste modo, o JavaScript está dentro do HTML.
 ## - Outro método
 
 Neste método, vamos criar praticamente tudo do mesmo modo, a diferença é que vamos separar o JavaScript do Html com a criação de um novo arquivo, o `script.js`
+
+## - Criar o documento HTML
+## - Colocar o botão
+
+Utilizaremos a tag `<button>` para criar o botão e adicionaremos a função `"onclick"`(ao clicar) , e em baixo colocar um id no paragrafo para especificá-lo
+
+`<body>`
+
+`<button type="button" onclick="document.getElementById('demo').innerHTML = Date()">` O texto que irá dentro do botão`</button>`
+
+`<p id="demo"`>texto que irá no paragrafo`</p>`
+
+`</body>`
