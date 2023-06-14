@@ -6,6 +6,7 @@ Para começar a exibir a data em HTML, primeiro vamos fazer um novo arquivo HTML
 
 
 `<!DOCTYPE html>`
+
 `<html>`
 
 `<head>`
@@ -44,6 +45,7 @@ Neste método, vamos criar praticamente tudo do mesmo modo, a diferença é que 
 ## - Criar o documento HTML
 
 `<!DOCTYPE html>`
+
 `<html>`
 
 `<head>`
