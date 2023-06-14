@@ -1,6 +1,6 @@
 # Caderno JS
 
-## - Criando o documento HTML
+### - Criando o documento HTML
 
 Para começar a exibir a data em HTML, primeiro vamos fazer um novo arquivo HTML, como por exemplo "index.html". Logo após criar o arquivo, colocaremos as tags básicas do arquivo HTML, <html> <head> <title> <body>, vamos monta-lá da seguinte forma : 
 
@@ -36,3 +36,6 @@ Utilizaremos a tag `<button>` para criar o botão e adicionaremos a função `"o
 
 
 Deste modo, o JavaScript está dentro do HTML.
+
+## - Outro método
+
