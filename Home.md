@@ -16,4 +16,4 @@ sendo o "/" o caractér que fecha a tag, pode se usar o comando html5 para agili
 
 ## 2 - Colocando os botões
 
-Utilizaremos a tag `<button>` para criar o botão e adicionaremos a função `"onclick"` para torná-lo clicável, e dar ao botão um id 
+Utilizaremos a tag `<button>` para criar o botão e adicionaremos a função `"onclick"` para torná-lo clicável, e em baixo colocar um id no paragrafo para especificá-lo
