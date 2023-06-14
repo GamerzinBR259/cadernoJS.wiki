@@ -1,6 +1,6 @@
 # Caderno JS
 
-## 1 - criar o documento HTML
+## - Criando o documento HTML
 
 Para começar a exibir a data em HTML, primeiro vamos fazer um novo arquivo HTML, como por exemplo "index.html". Logo após criar o arquivo, colocaremos as tags básicas do arquivo HTML, <html> <head> <title> <body>, vamos monta-lá da seguinte forma : 
 
@@ -22,13 +22,17 @@ Para começar a exibir a data em HTML, primeiro vamos fazer um novo arquivo HTML
  
 sendo o "/" o caractér que fecha a tag, pode se usar o comando html5 para agilizar o processo.
 
-## 2 - Colocando os botões
+## - Colocando os botões
 
 Utilizaremos a tag `<button>` para criar o botão e adicionaremos a função `"onclick"`(ao clicar) , e em baixo colocar um id no paragrafo para especificá-lo
+
+`<body>`
 
 `<button type="button" onclick="document.getElementById('demo').innerHTML = Date()">` O texto que irá dentro do botão`</button>`
 
 `<p id="demo"`>texto que irá no paragrafo`</p>`
+
+`</body>`
 
 
 Deste modo, o JavaScript está dentro do HTML.
