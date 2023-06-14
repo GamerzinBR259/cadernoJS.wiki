@@ -79,8 +79,8 @@ Utilizaremos a tag `<button>` para criar o botão e adicionaremos a função `"o
 Para realizar a linkagem do JavaScript no HTML, pode se fazer do seguinte método
 
 
-<body>
+`<body>`
 
-<script src="script.js"></script>
+`<script src="script.js"></script>`
 
-</body>
+`</body>`
