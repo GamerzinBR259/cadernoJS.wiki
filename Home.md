@@ -178,3 +178,13 @@ Logo em seguida, adicionaremos a função `"onclick"`(ao clicar) no botão, e de
 `<button type="button" id="voltar" onclick="document.getElementById('myImage').src='Lampada_off.gif'">Texto que irá no botão</button>`
 
 </body>
+
+Também adicionaremos uma imagem para que fique ativada caso ainda nenhum botão seja clicado.
+
+`<body>`
+
+`<button type="button" id="mudar" onclick="document.getElementById('myImage').src='Lampada_on.gif'">Texto que irá no botão</button>` 
+
+`<img id="myImage" src="Lampada_off.gif" style="width:100px">`
+
+`<button type="button" id="voltar" onclick="document.getElementById('myImage').src='Lampada_off.gif'">Texto que irá no botão</button>`
