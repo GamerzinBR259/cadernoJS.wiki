@@ -78,7 +78,7 @@ Utilizaremos a tag `<button>` para criar o botão e adicionaremos a função `"o
 
 `<body>`
 
-`<button type="button" onclick="document.getElementById('demo').innerHTML = Date()">` O texto que irá dentro do botão`</button>`
+`<button type="button" onclick="datahora()">` O texto que irá dentro do botão`</button>`
 
 `<p id="demo"`>texto que irá no paragrafo`</p>`
 
@@ -169,7 +169,7 @@ Utilizaremos a tag `<button>` para criar o botão e em sequência colocaremos um
 
 `<button type="button" id="voltar">Texto que irá no botão</button>` 
 
-Logo em seguida, adicionaremos a função "onclick"(ao clicar) no botão, e dentro dele, colocaremos a função JavaScript.
+Logo em seguida, adicionaremos a função "onclick"(ao clicar) no botão, e dentro do onclick, colocaremos a função JavaScript.
 
 `<body>`
 
@@ -192,3 +192,36 @@ Também adicionaremos uma imagem para que fique ativada caso ainda nenhum botão
 ### - Outro método
 
 Neste método, vamos criar praticamente tudo do mesmo modo, a diferença é que vamos separar o JavaScript do Html com a criação de um novo arquivo, como por exemplo o `script.js`.
+
+### - Criar o arquivo HTML
+
+Para começar a exibir a data em HTML, primeiro vamos fazer um novo arquivo HTML, como por exemplo "index.html". Logo após criar o arquivo, colocaremos as tags básicas do arquivo HTML, <html> <head> <title> <body>, vamos monta-lá da seguinte forma : 
+
+
+`<!DOCTYPE html>`
+
+`<html>`
+
+`<head>`
+
+`<meta charset="UTF-8">`
+
+`<meta http-equiv="X-UA-Compatible" content="IE=edge">`
+
+`<meta name="viewport" content="width=device-width, initial-scale=1.0">`
+
+`<title></title>`
+
+`</head>`
+
+`<body>`
+
+`</body>`
+
+`</html>`
+ 
+sendo o "/" o caractér que fecha a tag, também pode se usar o comando html5 para agilizar o processo.
+
+### - Colocar os dois botões no HTML, um para mudar a imagem e outro para voltar a imagem original
+
+Utilizaremos a tag `<button>` para criar o botão e em sequência colocaremos a função "onclick"(ao clicar) no botão, e dentro do onclick, colocaremos o nome da função juntamente com seus parênteses. 
