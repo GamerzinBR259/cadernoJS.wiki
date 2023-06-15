@@ -119,3 +119,7 @@ E por fim, faltou para nós só linkarmos a função criada no botão que esta d
 Vale ressaltar que jamais se esqueça dos parênteses na hora que colocar a função dentro do onclick, pois é assim que o programa reconhecerá que aquilo se trata de uma Função JavaScript. 
 
 # Tutorial 2 - Como fazer a transição de imagens no HTML com JavaScript de duas formas diferentes
+
+### - Introdução
+
+Neste tutorial iremos aprender a fazer transição de imagens no HTML utilizando o JavaScript, utilizando dois botões para realizar esse processo.
