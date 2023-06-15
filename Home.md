@@ -86,7 +86,7 @@ Utilizaremos a tag `<button>` para criar o botão e adicionaremos a função `"o
 
 ### - Criar o arquivo JavaScript e linkar ao HTML
 
-Para realizar a linkagem do JavaScript no HTML, pode se fazer do seguinte método
+Para realizar a linkagem do JavaScript no HTML, podemos fazer do seguinte método
 
 
 `<body>`
@@ -245,3 +245,16 @@ Também adicionaremos uma imagem para que fique ativada caso ainda nenhum botão
 `<button type="button" onclick="off()">Texto que irá no botão</button>`
 
 `</body>`
+
+### - Criar o arquivo JavaScript e linkar ao HTML
+
+Para realizar a linkagem do JavaScript no HTML, podemos fazer do seguinte método
+
+
+`<body>`
+
+`<script src="script.js"></script>`
+
+`</body>`
+
+### - Criar uma função JavaScript
