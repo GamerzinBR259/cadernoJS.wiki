@@ -1,10 +1,10 @@
 # 1 Tutorial - Como Exibir a data em Documento HTML em duas formas diferentes
 
-## Introdução
+### Introdução
 
 Neste tutorial iremos aprender a como criar uma página HMTL básica com um botão, e ao clicar nesse botão, utiliza uma função JavaScript e exibe a data e hora atuais.
 
-## - Criar o arquivo HTML
+### - Criar o arquivo HTML
 
 Para começar a exibir a data em HTML, primeiro vamos fazer um novo arquivo HTML, como por exemplo "index.html". Logo após criar o arquivo, colocaremos as tags básicas do arquivo HTML, <html> <head> <title> <body>, vamos monta-lá da seguinte forma : 
 
@@ -27,7 +27,7 @@ Para começar a exibir a data em HTML, primeiro vamos fazer um novo arquivo HTML
  
 sendo o "/" o caractér que fecha a tag, pode se usar o comando html5 para agilizar o processo.
 
-## - Colocar o botão
+### - Colocar o botão
 
 Utilizaremos a tag `<button>` para criar o botão e adicionaremos a função `"onclick"`(ao clicar) , e em baixo colocar um id no paragrafo para especificá-lo
 
@@ -42,11 +42,11 @@ Utilizaremos a tag `<button>` para criar o botão e adicionaremos a função `"o
 
 Deste modo, o JavaScript está dentro do HTML.
 
-## - Outro método
+### - Outro método
 
 Neste método, vamos criar praticamente tudo do mesmo modo, a diferença é que vamos separar o JavaScript do Html com a criação de um novo arquivo, o `script.js`
 
-## - Criar o arquivo HTML
+### - Criar o arquivo HTML
 
 `<!DOCTYPE html>`
 
@@ -66,7 +66,7 @@ Neste método, vamos criar praticamente tudo do mesmo modo, a diferença é que 
 
 pode se usar o comando html5 para agilizar o processo.
 
-## - Colocar o botão
+### - Colocar o botão
 
 Utilizaremos a tag `<button>` para criar o botão e adicionaremos a função `"onclick"`(ao clicar) , e em baixo colocar um id no paragrafo para especificá-lo
 
@@ -78,7 +78,7 @@ Utilizaremos a tag `<button>` para criar o botão e adicionaremos a função `"o
 
 `</body>`
 
-## - Criar o arquivo JavaScript e linkar ao HTML
+### - Criar o arquivo JavaScript e linkar ao HTML
 
 Para realizar a linkagem do JavaScript no HTML, pode se fazer do seguinte método
 
@@ -89,7 +89,7 @@ Para realizar a linkagem do JavaScript no HTML, pode se fazer do seguinte métod
 
 `</body>`
 
-## - Criar uma função JavaScript
+### - Criar uma função JavaScript
 
 Para podermos recriar o código dentro do JavaScript, precisaremos criar uma função vazia na que deve ter seu conteúdo explícito entre as chaves da função 
 
@@ -97,7 +97,7 @@ function datahora(){
 
 }
 
-## - Criar a função que exiba a Data e Hora atuais ao clicar no botão programado
+### - Criar a função que exiba a Data e Hora atuais ao clicar no botão programado
 
 Feita a função datahora(), agora colocaremos o código que queremos que seja executado dentro dela, como no exemplo a seguir.
 
@@ -109,7 +109,7 @@ function datahora(){
 
 Esta função tem o mesmo efeito que a outra, a principal diferença é a facilidade do código por ser menor e mais prático, além de separá-lo do HTML e tendo um arquivo próprio, tendo mais organização.
 
-## - Linkar a função do JavaScript no botão criado no HTML
+### - Linkar a função do JavaScript no botão criado no HTML
 
 E por fim, faltou para nós só linkarmos a função criada no botão que esta dentro do HTML, algo simples de se fazer, pois pegaremos o nome da função, que no caso é `datahora()` e colocaremos dentro do `onclick`, que ficará da seguinte maneira
 
