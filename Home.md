@@ -158,3 +158,23 @@ Para começar a exibir a data em HTML, primeiro vamos fazer um novo arquivo HTML
 `</html>`
  
 sendo o "/" o caractér que fecha a tag, também pode se usar o comando html5 para agilizar o processo.
+
+### - Colocar os dois botões no HTML, um para mudar a imagem e outro para voltar a imagem original
+
+Utilizaremos a tag `<button>` para criar o botão e em sequência colocaremos um id no botão para especificá-lo.
+
+`<body>`
+
+`<button type="button" id="mudar">Texto que irá no botão</button>` 
+
+`<button type="button" id="voltar">Texto que irá no botão</button>` 
+
+Logo em seguida, adicionaremos a função `"onclick"`(ao clicar) no botão, e dentro dele, colocaremos a função JavaScript.
+
+`<body>`
+
+`<button type="button" id="mudar" onclick="document.getElementById('myImage').src='Lampada_on.gif'">Texto que irá no botão</button>` 
+
+`<button type="button" id="voltar" onclick="document.getElementById('myImage').src='Lampada_off.gif'">Texto que irá no botão</button>`
+
+</body>
