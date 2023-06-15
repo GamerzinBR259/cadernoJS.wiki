@@ -1,6 +1,6 @@
 # 1 Tutorial - Como Exibir a data em Documento HTML de duas formas diferentes
 
-### Introdução
+### - Introdução
 
 Neste tutorial iremos aprender a como criar uma página HMTL básica com um botão, e ao clicar nesse botão, utiliza uma função JavaScript e exibe a data e hora atuais.
 
