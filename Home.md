@@ -233,3 +233,15 @@ Utilizaremos a tag `<button>` para criar o botão e em sequência colocaremos a 
 `<button type="button" onclick="off()">Texto que irá no botão</button>`
 
 `</body>`
+
+Também adicionaremos uma imagem para que fique ativada caso ainda nenhum botão seja clicado.
+
+`<body>`
+
+`<button type="button" onclick="on()">Texto que irá no botão</button>` 
+
+`<img id="myImage" src="Lampada_off.gif" style="width:100px">`
+
+`<button type="button" onclick="off()">Texto que irá no botão</button>`
+
+`</body>`
