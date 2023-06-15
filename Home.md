@@ -50,7 +50,7 @@ Deste modo, o JavaScript está dentro do HTML.
 
 ### - Outro método
 
-Neste método, vamos criar praticamente tudo do mesmo modo, a diferença é que vamos separar o JavaScript do Html com a criação de um novo arquivo, o `script.js`
+Neste método, vamos criar praticamente tudo do mesmo modo, a diferença é que vamos separar o JavaScript do Html com a criação de um novo arquivo, como por exemplo o `script.js`.
 
 ### - Criar o arquivo HTML
 
@@ -188,3 +188,7 @@ Também adicionaremos uma imagem para que fique ativada caso ainda nenhum botão
 `<img id="myImage" src="Lampada_off.gif" style="width:100px">`
 
 `<button type="button" id="voltar" onclick="document.getElementById('myImage').src='Lampada_off.gif'">Texto que irá no botão</button>`
+
+### - Outro método
+
+Neste método, vamos criar praticamente tudo do mesmo modo, a diferença é que vamos separar o JavaScript do Html com a criação de um novo arquivo, como por exemplo o `script.js`.
