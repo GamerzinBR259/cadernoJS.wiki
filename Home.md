@@ -282,3 +282,21 @@ function off(){
 
     document.getElementById('myImage').src='Lampada_off.gif'
 }
+
+Esta função tem o mesmo efeito que a outra, a principal diferença é a facilidade do código por ser menor e mais prático, além de separá-lo do HTML e tendo um arquivo próprio, tendo mais organização.
+
+### - Linkar a função do JavaScript nos botões criados no HTML
+
+E por fim, faltou para nós só linkarmos a função criada no botão que esta dentro do HTML, algo simples de se fazer, pois pegaremos os nomes das funções, que no caso são `on()` e `off()` e colocaremos dentro do `onclick`, que ficará da seguinte maneira
+
+`<body>`
+
+`<button type="button" onclick="on()">Texto que irá no botão</button>`
+
+`<img id="myImage" src="Lampada_off.gif" style="width:100px">`
+
+`<button type="button" onclick="off()">Texto que irá no botão</button>`
+
+`</body>`
+
+Vale ressaltar que jamais se esqueça dos parênteses na hora que colocar a função dentro do onclick, pois é assim que o programa reconhecerá que aquilo se trata de uma Função JavaScript.
