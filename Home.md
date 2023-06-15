@@ -169,7 +169,7 @@ Utilizaremos a tag `<button>` para criar o botão e em sequência colocaremos um
 
 `<button type="button" id="voltar">Texto que irá no botão</button>` 
 
-Logo em seguida, adicionaremos a função `"onclick"`(ao clicar) no botão, e dentro dele, colocaremos a função JavaScript.
+Logo em seguida, adicionaremos a função "onclick"(ao clicar) no botão, e dentro dele, colocaremos a função JavaScript.
 
 `<body>`
 
