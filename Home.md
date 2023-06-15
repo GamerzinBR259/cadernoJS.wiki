@@ -225,3 +225,11 @@ sendo o "/" o caractér que fecha a tag, também pode se usar o comando html5 pa
 ### - Colocar os dois botões no HTML, um para mudar a imagem e outro para voltar a imagem original
 
 Utilizaremos a tag `<button>` para criar o botão e em sequência colocaremos a função "onclick"(ao clicar) no botão, e dentro do onclick, colocaremos o nome da função juntamente com seus parênteses. 
+
+`<body>`
+
+`<button type="button" onclick="on()">Texto que irá no botão</button>`
+
+`<button type="button" onclick="off()">Texto que irá no botão</button>`
+
+`</body>`
