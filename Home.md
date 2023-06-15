@@ -257,7 +257,7 @@ Para realizar a linkagem do JavaScript no HTML, podemos fazer do seguinte métod
 
 `</body>`
 
-### - Criar uma função JavaScript
+### - Criar as funções  JavaScript
 
 Para podermos recriar o código dentro do JavaScript, precisaremos criar uma função vazia na que deve ter seu conteúdo explícito dentre as chaves da função.
 
@@ -267,4 +267,18 @@ function on(){
 
 function off(){
 
+}
+
+### - Criar uma função que a imagem muda ao clicar no botão desejado
+
+Criadas as funções on() e off(), agora colocaremos o código que queremos que seja executado dentro delas, como no exemplo a seguir.
+
+function on(){
+    
+    document.getElementById('myImage').src='Lampada_on.gif'
+}
+
+function off(){
+
+    document.getElementById('myImage').src='Lampada_off.gif'
 }
