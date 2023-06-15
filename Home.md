@@ -1,4 +1,4 @@
-# 1 Tutorial - Como Exibir a data em Documento HTML em duas formas diferentes
+# 1 Tutorial - Como Exibir a data em Documento HTML de duas formas diferentes
 
 ### Introdução
 
@@ -117,3 +117,5 @@ E por fim, faltou para nós só linkarmos a função criada no botão que esta d
 
 
 Vale ressaltar que jamais se esqueça dos parênteses na hora que colocar a função dentro do onclick, pois é assim que o programa reconhecerá que aquilo se trata de uma Função JavaScript. 
+
+# Tutorial 2 - Como fazer a transição de imagens no HTML com JavaScript de duas formas diferentes
